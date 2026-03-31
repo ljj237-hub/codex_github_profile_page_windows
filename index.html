@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>개발자 포트폴리오 | 홍길동</title>
+    <meta
+      name="description"
+      content="홍길동 개발자 포트폴리오: 소개, 프로젝트, 경력, 연락처"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;700;800&family=Noto+Sans+KR:wght@400;500;700;800&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var storageKey = "portfolio-theme";
+        var savedTheme = "";
+        try {
+          savedTheme = localStorage.getItem(storageKey) || "";
+        } catch (error) {}
+
+        var preferredTheme =
+          savedTheme === "light" || savedTheme === "dark"
+            ? savedTheme
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+
+        document.documentElement.setAttribute("data-theme", preferredTheme);
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark">{ }</span>
+        <span>홍길동</span>
+      </a>
+      <div class="header-actions">
+        <nav aria-label="주요 메뉴">
+          <ul>
+            <li><a href="#about">소개</a></li>
+            <li><a href="#projects">프로젝트</a></li>
+            <li><a href="#experience">경력</a></li>
+            <li><a href="#contact">연락</a></li>
+          </ul>
+        </nav>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="다크 모드로 전환"
+        >
+          <span class="theme-toggle__knob" aria-hidden="true"></span>
+          <span class="theme-toggle__text">다크</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section" data-reveal>
+        <p class="eyebrow">풀스택 개발자</p>
+        <h1>
+          문제를 구조화하고
+          <span>사용자가 체감하는 제품으로 구현합니다.</span>
+        </h1>
+        <p class="hero-copy">
+          기획 의도를 코드로 정확히 옮기고, 안정적인 백엔드와 명확한
+          프론트엔드를 연결해 서비스 품질을 높입니다. 성능, 접근성,
+          유지보수성을 함께 고려하며 제품을 만듭니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">프로젝트 보기</a>
+          <a class="btn btn-ghost" href="#contact">협업 문의</a>
+        </div>
+        <ul class="highlights">
+          <li><span>문제 해결</span>요구사항을 기능으로 빠르게 구체화합니다</li>
+          <li><span>협업 중심</span>기획, 디자인, 개발 간 소통을 주도합니다</li>
+          <li><span>품질 지향</span>성능과 안정성을 동시에 챙깁니다</li>
+        </ul>
+      </section>
+
+      <section id="about" class="section split" data-reveal>
+        <div>
+          <p class="eyebrow">소개</p>
+          <h2>제품 관점으로 개발합니다</h2>
+        </div>
+        <p>
+          모호한 요구사항을 구조화해 실무에서 바로 쓰이는 소프트웨어로
+          구현하는 데 강점이 있습니다. 백엔드 API 설계부터 프론트엔드 UX 개선,
+          배포 자동화까지 end-to-end로 다루며 팀이 오래 유지할 수 있는 코드를
+          지향합니다. 최근에는 AI 기반 업무 자동화와 개발 생산성 개선에
+          집중하고 있습니다.
+        </p>
+      </section>
+
+      <section class="section skills" data-reveal>
+        <p class="eyebrow">주요 기술</p>
+        <ul>
+          <li>TypeScript</li>
+          <li>React</li>
+          <li>Next.js</li>
+          <li>Node.js</li>
+          <li>Python</li>
+          <li>PostgreSQL</li>
+          <li>AWS</li>
+          <li>Docker</li>
+          <li>CI/CD</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">주요 프로젝트</p>
+          <h2>프로젝트</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-type">서비스 개발</p>
+            <h3>실시간 운영 모니터링 대시보드</h3>
+            <p>
+              운영 및 CS 팀이 이슈를 즉시 파악할 수 있도록 웹소켓 기반
+              실시간 상태판과 권한별 뷰를 설계하고 구현했습니다.
+            </p>
+            <p class="tags">React / Node.js / PostgreSQL / Redis</p>
+            <div class="project-links">
+              <a href="#" aria-label="데모 링크">데모</a>
+              <a href="#" aria-label="소스 코드">코드</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <p class="project-type">플랫폼</p>
+            <h3>사내 데이터 분석 SDK</h3>
+            <p>
+              공통 이벤트 스키마와 모듈형 수집기를 구축해 신규 서비스의 분석
+              연동 시간을 크게 단축했습니다.
+            </p>
+            <p class="tags">TypeScript / Express / ClickHouse</p>
+            <div class="project-links">
+              <a href="#" aria-label="케이스 스터디">케이스 스터디</a>
+              <a href="#" aria-label="소스 코드">코드</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <p class="project-type">성능 개선</p>
+            <h3>커머스 프론트엔드 리뉴얼</h3>
+            <p>
+              페이지 렌더링 전략을 재정비하고 번들 및 이미지 최적화를 적용해
+              체감 속도와 사용자 전환 흐름을 개선했습니다.
+            </p>
+            <p class="tags">Next.js / GraphQL / Vercel</p>
+            <div class="project-links">
+              <a href="#" aria-label="결과 보기">결과 보기</a>
+              <a href="#" aria-label="기술 회고">기술 회고</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section timeline" data-reveal>
+        <div class="section-head">
+          <p class="eyebrow">경력</p>
+          <h2>실무 경험</h2>
+        </div>
+        <div class="timeline-list">
+          <article>
+            <p class="period">2023 - 현재</p>
+            <h3>시니어 개발자 / [현재 회사명]</h3>
+            <p>
+              핵심 도메인 API와 프론트엔드 아키텍처를 주도하며, 제품 안정성과
+              개발 속도를 함께 높이는 방향으로 팀 개발 문화를 개선했습니다.
+            </p>
+          </article>
+          <article>
+            <p class="period">2021 - 2023</p>
+            <h3>풀스택 개발자 / [이전 회사명]</h3>
+            <p>
+              신규 기능을 end-to-end로 개발하고 테스트 및 CI/CD 표준을
+              도입해 배포 안정성과 협업 효율을 향상시켰습니다.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact" data-reveal>
+        <p class="eyebrow">연락</p>
+        <h2>함께 만들고 싶은 서비스가 있나요?</h2>
+        <p>
+          협업, 프로젝트 외주, 정규 포지션 제안을 환영합니다.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:you@example.com">you@example.com</a>
+          <a href="https://github.com/your-username">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-id">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> 홍길동. GitHub Pages로 제작했습니다.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
