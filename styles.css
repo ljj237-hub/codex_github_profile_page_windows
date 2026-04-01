@@ -436,13 +436,13 @@ p {
   font-size: 0.93rem;
 }
 
-[data-reveal] {
+html[data-js="enhanced"] [data-reveal] {
   opacity: 0;
   transform: translateY(24px);
   transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
-[data-reveal].is-visible {
+html[data-js="enhanced"] [data-reveal].is-visible {
   opacity: 1;
   transform: translateY(0);
 }
